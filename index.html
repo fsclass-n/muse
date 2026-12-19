@@ -68,6 +68,11 @@
   .pick{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   .pick .card p{color:var(--muted)}
   .note{border:1px solid #7c5c12;background:rgba(251,191,36,.08);border-radius:var(--radius);padding:24px;color:#fde68a}
+  .update{border:1px solid #155e75;background:linear-gradient(180deg,rgba(56,189,248,.14),rgba(52,211,153,.08));border-radius:var(--radius);padding:28px}
+  .update h2{font-size:clamp(24px,3.4vw,34px)}
+  .update ul{margin:0;padding-left:20px;color:#dbe4ff}
+  .update li{margin:10px 0}
+  .update .src{color:var(--muted);margin:18px 0 0;font-size:14px}
   footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted)}
   .sources li{margin:8px 0}
   @media(max-width:860px){.cards,.pick,.grid2{grid-template-columns:1fr}.meta{grid-template-columns:1fr 1fr}.navlinks{display:none}}
@@ -98,6 +103,21 @@
     </div>
   </div>
 </header>
+
+<section id="update" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="update">
+      <h2>🆕 2026-12-19 업데이트</h2>
+      <ul>
+        <li><b>경쟁 구도가 3종에서 9종으로 넓어졌습니다.</b> 뉴시스가 국내에서 쓸 수 있는 AI 에이전트 9종을 정리했습니다. 뮤즈·피클·버드 외에 오픈AI 닷츠, 구글 제미나이 에이전트, 앤스로픽 클로드 듀엣, SK텔레콤 에이닷올, 정부 주도 ‘모두의 AI’ 3종이 함께 다뤄집니다.</li>
+        <li><b>전화 대행은 피클만이 아닙니다.</b> 에이닷올도 대리 통화를 하며, 피클은 회사 공용번호, 에이닷올은 본인 휴대전화 번호가 찍히는 점이 다릅니다.</li>
+        <li><b>이용자 수 수치가 나왔지만 조사업체별 편차가 큽니다.</b> 와이즈앱 기준 12월 15일 피클 DAU 151만 명, 뮤즈 58만 명으로 보도됐지만, 센서타워 기준으로는 피클 40만 9,706명, 뮤즈 26만 8,363명으로 피클 기준 약 3.7배 차이가 납니다.</li>
+        <li><b>피클 충전 티켓 가격은 확인 중입니다.</b> 이 페이지의 5,900원/3,500원과 다르게 4,600원/2,300원이라는 보도가 있어, 앱에서 실제 가격을 확인한 뒤 반영하겠습니다.</li>
+      </ul>
+      <p class="src">출처: <a href="https://www.newsis.com/view/NISX20261218_0003915045">뉴시스 9종 정리</a> · <a href="https://m.etoday.co.kr/news/view/2662715">이투데이 DAU·가격 보도</a></p>
+    </div>
+  </div>
+</section>
 
 <section id="agents">
   <div class="wrap">
