@@ -12,14 +12,22 @@
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-바로보기-2ea44f?style=for-the-badge)](https://fsclass-n.github.io/muse/)
 [![About](https://img.shields.io/badge/ABOUT-이%20프로젝트는-0969da?style=for-the-badge)](./ABOUT.md)
-[![기준일](https://img.shields.io/badge/기준일-2026--12--25-orange?style=for-the-badge)](#출처와-주의사항)
+[![기준일](https://img.shields.io/badge/기준일-2026--12--26-orange?style=for-the-badge)](#출처와-주의사항)
 
 </div>
 
 ---
 
 > [!NOTE]
-> **🆕 2026-12-25 업데이트**
+> **🆕 2026-12-26 업데이트**
+>
+> - 12월 25일 국내 애플 앱스토어 무료 앱 순위는 뮤즈 1위, 피클 2위, 버드 3위가 됐고, 구글 플레이에서는 버드 1위, 뮤즈 2위, 피클 3위가 12월 26일에도 유지됐습니다. 양대 앱마켓 모두 세 서비스가 1~3위를 차지했습니다.
+> - SBS 오그랲이 12개 과제로 실사용 테스트를 한 결과 뮤즈는 고르게 강했고, 피클은 국내 실생활 과제에서 선전했으며, 버드는 네이버 서비스 공식 연동으로 뒤지지 않았습니다. 한 방송사의 자체 테스트입니다.
+>
+> 출처: [아주경제](https://www.ajunews.com/view/20261224141130177) · [SBS 오그랲](https://premium.sbs.co.kr/article/y0F3ctfrqO)
+
+> [!NOTE]
+> **2026-12-25 업데이트**
 >
 > - 12월 24일 오전 10시 기준 국내 구글 플레이 무료 앱 인기 순위는 버드 1위, 뮤즈 2위, 피클 3위로 하루 만에 선두가 바뀌었습니다. 애플 앱스토어에서는 피클·뮤즈·버드가 나란히 2~4위에 올랐습니다.
 > - 피클은 모바일인덱스 기준 12월 22일 국내 DAU 100만 9,592명으로 출시 두 달 만에 100만명을 돌파했습니다.
