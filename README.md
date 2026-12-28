@@ -27,7 +27,10 @@
 > - 개인정보 설정도 갈립니다. 피클은 선택 항목('피클 개선에 함께하기')을 켜야, 뮤즈는 'AI 모델 개선에 도움 주기' 설정에 따라 대화 등이 학습에 쓰이고, 버드는 AI 학습에 쓰지 않는다고 방침에 명시했습니다(비즈워치 12월 23일 처리방침 비교).
 > - 한국경제의 회식 예약 실사용 테스트에서는 피클의 AI 전화가 매장 자동 안내에 막혔고, 버드는 네이버 예약을 약 1초 만에 마쳤지만 캐치테이블은 막혔습니다. 피클은 반대로 네이버 예약이 안 되고 캐치테이블은 약 5분 만에 됐습니다. 플랫폼별 접근 정책이 활용도를 가르는 사례입니다(한 매장 테스트).
 >
-> 출처: [아주경제](https://www.ajunews.com/view/20261224141130177) · [SBS 오그랲](https://premium.sbs.co.kr/article/y0F3ctfrqO) · [뉴시스](https://n.news.naver.com/mnews/article/003/0014407177) · [파이낸스투데이](https://fntoday.co.kr/news/articleView.html?idxno=411733) · [한국경제](https://www.hankyung.com/article/202612236634g)
+> - 버드는 12월 24~26일 3일 연속 구글 플레이 생산성 부문(무료) 1위를 지켰습니다(모바일인덱스, 한국경제 12월 27일).
+> - 캐릭터도 경쟁 요소입니다. 버드는 상황에 따라 색이 바뀌는 반투명 새, 뮤즈는 봉제 인형 '졸리', 피클은 한글 자음 'ㅍ'을 본뜬 캐릭터를 앞세웁니다. 계정을 맡기는 불안을 귀여움으로 누그러뜨리는 전략이라는 분석과 함께, 위험을 가리는 '큐트워싱'이라는 비판도 나옵니다(조선비즈 12월 27일).
+> - 피클은 메타·시에라가 주도하는 에이전트 개방형 통신 규격 '포피' 설계에도 참여했습니다(연합뉴스 AI위클리).
+> 출처: [아주경제](https://www.ajunews.com/view/20261224141130177) · [SBS 오그랲](https://premium.sbs.co.kr/article/y0F3ctfrqO) · [뉴시스](https://n.news.naver.com/mnews/article/003/0014407177) · [파이낸스투데이](https://fntoday.co.kr/news/articleView.html?idxno=411733) · [한국경제](https://www.hankyung.com/article/202612236634g) · [한국경제(버드 순위)](https://www.hankyung.com/article/2026122741061) · [조선비즈](https://biz.chosun.com/it-science/ict/2026/12/27/M5YEPROMEZCOPDWURQ7Q7LMGWM/)
 
 > [!NOTE]
 > **2026-12-25 업데이트**
